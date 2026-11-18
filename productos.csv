@@ -6,7 +6,7 @@ CODIGO;PRODUCTO;VR.VENTA
 1005;Coca Cola 1 L.;5200
 1006;Atun Van Camps agua 80 gr.;7000
 1007;Color La Gran Cocina 20 gr.;1000
-1008;CD Colgate anticaries 60 ml.;4000
+1008;CD Colgate anticaries 60 ml.;4200
 1009;Bocadillo El Caribe 200 gr.;3900
 1010;Salsa roja Fruco mini;1200
 1011;Gastrum Plus;3000
@@ -27,7 +27,7 @@ CODIGO;PRODUCTO;VR.VENTA
 1027;Antioqueno garrafa roja;128000
 1028;Galleta Ducales x 3;1000
 1029;Antioqueno botella azul;53000
-1030;Antioqueno media azul;28000
+1030;Antioqueno media azul;30000
 1031;Antioqueno tetra azul 1L.;60000
 1032;Cono mega Tosty vainilla;4200
 1033;Dolex;1100
@@ -127,7 +127,7 @@ CODIGO;PRODUCTO;VR.VENTA
 1131;Det. Ultrex 500 gr.;4000
 1132;Margarita crema y cebolla;2800
 1133;Espaguetis Doria 250 gr.;2400
-1134;CH. Johnson sobre;1600
+1134;CH. Johnson sobre;1700
 1135;Pastas Doria;2400
 1136;Coca Cola lata pna. 269 ml.;2000
 1137;PH Elite naranjado;2500
@@ -186,6 +186,7 @@ CODIGO;PRODUCTO;VR.VENTA
 1192;Maggi desmenuzado;600
 1193;Arvejas y zanahoria Zenu lata;5900
 1194;Manzana Postobon 1.5 L;4500
+1195;Salsa pina DyP 200 gr.;6700
 1196;Jumbo mini;1500
 1197;Colombiana 2.5 L.;6200
 1198;Manzana Postobon 2.5 L.;6200
@@ -215,7 +216,7 @@ CODIGO;PRODUCTO;VR.VENTA
 1222;Galleta horneada La 96 20 gr.;800
 1223;Alpin caja;3700
 1224;Avena Alpina vaso;4000
-1225;Alpin bolsa;2700
+1225;Alpin bolsa;2800
 1226;Vino Sanson;27000
 1227;Alcohol JGB 120 ml.;3700
 1228;Aceite Oliosoya 250 ml.;4300
@@ -234,8 +235,8 @@ CODIGO;PRODUCTO;VR.VENTA
 1242;Rizadas Yupi de mayonesa;2300
 1243;Avena Quaker hojuela 190 gr.;2300
 1244;Adhesivo Rocket;1300
-1245;Boggy;2300
-1246;Bon Yurt grande;4800
+1245;Boggy;2500
+1246;Bon Yurt grande;5500
 1247;Gummy ball sandia;800
 1248;Del Valle frutal pet 1.2 L.;4800
 1249;Rama caja 250 gr.;8200
@@ -358,6 +359,7 @@ CODIGO;PRODUCTO;VR.VENTA
 1369;Tapabocas individual D1;1000
 1370;Big Cola;1700
 1371;PH Scott grande cuidado completo;2500
+1372;Milo bolsa cierre 100 gr.;6000
 1373;Gatorlit 600 ml.;4800
 1374;Det. Ak-1 450 gr.;6000
 1375;Protectores Nosotras individual;200
@@ -376,12 +378,12 @@ CODIGO;PRODUCTO;VR.VENTA
 1391;Aroma granulado 150 gr.;25800
 1392;Espagueti Comarrico 250 gr.;2000
 1393;Cerveza Corona 355 ml.;5000
-1394;Det. Fab 450 gr.;6000
+1394;Det. Fab 450 gr.;6500
 1395;Vel Rosita;3500
 1396;Gomitas Grissly pna. 40 gr.;1700
 1397;Salero Refisal;1500
 1398;PH Super Blanko max x12 und.;24000
-1399;Dte. Rexona rollon;4200
+1399;Dte. Rexona rollon;4500
 1400;CH. Alma de Romero 18 ml.;1400
 1401;Alka Seltzer;1500
 1402;Bianchi Chocomani;1600
@@ -495,6 +497,7 @@ CODIGO;PRODUCTO;VR.VENTA
 1513;Noxpirin Sinus Tab;1500
 1514;Dte. Speed Stick Practitubo;3800
 1515;Oka Loka revolcon;300
+1516;Mq. Afeitar Quattro ;5500
 1517;Cocosette wafer 46 gr.;2400
 1518;Milo tetra 180 ml.;3500
 1519;Cigarrillo L & M (L y M) (LyM) 10;5200
@@ -531,6 +534,7 @@ CODIGO;PRODUCTO;VR.VENTA
 1552;Barra Tosh avena pasas 23 gr.;2300
 1553;Mortadela Zenu;7800
 1554;Aceite Oleosabor 420 ml.;5400
+1555;Margarina La Fina 220 gr.;7500
 1556;X Ray Dol Pack;2000
 1557;Aceite Oleosabor 250 ml.;3300
 1558;Rizadas Yupi de limon;2300
@@ -548,6 +552,7 @@ CODIGO;PRODUCTO;VR.VENTA
 1571;Chocoso;2600
 1572;Agua Cristal 1L.;2500
 1573;Axion mini 150gr.;2500
+1574;Margarina La Fina 110 gr.;4100
 1575;Mermelada Colombina DyP 200 gr.;5900
 1576;Club Colombia laton 473 ml.;5000
 1577;Suntea sobre 12 gr.;1600
@@ -564,6 +569,7 @@ CODIGO;PRODUCTO;VR.VENTA
 1588;Torta zanahoria casera;2800
 1589;Agua Brisa con gas 600 ml.;1800
 1590;MA Hey Razor 3 hojas;2300
+1591;Parmesano Alpina 40 gr.;6600
 1592;Panitos Dampy x 25;2200
 1593;Popetas;2200
 1594;Heineken lata 310 ml.;3700
@@ -603,6 +609,7 @@ CODIGO;PRODUCTO;VR.VENTA
 1629;Coca Cola vidrio pequena;1700
 1630;Toalla cocina Duramax ;9000
 1631;Det. Ultrex 125 gr.;1000
+1632;Atun Zenu frijoles - arvejas;5700
 1633;Panque vainilla Bimbo;2200
 1634;Fab liquido DyP 900 ml.;16000
 1636;Alcohol MK 350 ml.;6200
@@ -620,7 +627,7 @@ CODIGO;PRODUCTO;VR.VENTA
 1648;Savital cr trat brillo y nut 27 ml.;1800
 1649;Gomitas Grissly gde. 70-72 gr.;2400
 1650;Impermeable para moto;6000
-1651;Dte. Rexona tubo 30 gr.;4200
+1651;Dte. Rexona tubo 30 gr.;4500
 1652;Luker 224 gr.;19000
 1653;Pilas Varta AA carbon Zinc par;2600
 1654;Gelatina Frutino;2000
@@ -654,6 +661,7 @@ CODIGO;PRODUCTO;VR.VENTA
 1683;Arequipito;2300
 1684;Tampon Nosotras super x 1 unidad;1000
 1685;Jabon Deseo ;2300
+1686;Confite anis Colombina;200
 1687;Detergente liquido Goliat;3000
 1688;Crema Ponds;2600
 1689;Vive 100 grande 380 ml.;2800
@@ -662,7 +670,7 @@ CODIGO;PRODUCTO;VR.VENTA
 1692;Gansito;2400
 1693;Galleta mega sandwich;4200
 1694;Vaso de carton 7 oz;200
-1695;Mantequilla La Fina 125 gr.;2900
+1695;Mantequilla La Fina 125 gr.;3000
 1696;Wafer Jet;2000
 1697;Cuates lata 269 ml.;5500
 1698;Colombiana 1L ;3200
@@ -685,10 +693,12 @@ CODIGO;PRODUCTO;VR.VENTA
 1715;Trident mediano;1200
 1716;AC. Dove;1400
 1717;Ron Medellin 5 anos;34000
+1718;Galleta navidad Caravana 120 gr.;4400
 1719;Panitos Pequenin inidividual;300
 1720;RV Caldas rojo media;36000
 1721;Lapicero Bic Ecoclic;1000
 1722;Gel Ego mediano 25 ml.;1300
+1724;Galleta navidad Caravana 200 gr.;11400
 1725;Dte. Dove dermoaclarante;1400
 1726;Panitos Pequenin x 24;3800
 1727;Encendedor Swisslite;1600
@@ -739,11 +749,13 @@ CODIGO;PRODUCTO;VR.VENTA
 1772;Golpe Yupi ranchero 50 gr.;3000
 1773;Limoncitas Ramo;800
 1774;Antioqueno cuarto azul;19000
-1775;Yox de Alpina;2800
+1775;Yox de Alpina;3200
 1776;Cerveza Bacana lata 330 ml.;3200
 1777;Club Colombia lata 330 ml.;3500
+1778;Cereal Tosh artesanal 300 gr.;13400
 1779;Chocolatina Gol grande;1500
 1780;Turron Supercoco;300
+1781;Trident botellita x 36;5700
 1782;Brownie Bimbo;4100
 1783;Cifrut 400 ml.;1700
 1785;Esponja MiDia;1600
@@ -760,6 +772,7 @@ CODIGO;PRODUCTO;VR.VENTA
 1796;Advil Ultra /liquid fill;2800
 1797;Pandeyuca Pandapan;5000
 1798;Hit tetra 200 ml.;1500
+1799;Vela navidena surtida x 10;4600
 1801;Jabon Dove;4300
 1802;Pilas Eveready AAA ;1300
 1803;Ak-1 liquido DyP 1.800 ml.;22400
@@ -770,7 +783,7 @@ CODIGO;PRODUCTO;VR.VENTA
 1809;Harina de trigo Haz de Oros;2400
 1810;Servilleta Nova x 320;4800
 1811;Electrolit;9000
-1812;Trident pastilla x4;600
+1812;Trident Splash pastilla x4;600
 1813;Manzana Postobon 250 pet;2000
 1814;Coca Cola sin azucar 1.5 L.;6500
 1815;Max Fruticidas;200
@@ -790,7 +803,7 @@ CODIGO;PRODUCTO;VR.VENTA
 1830;Caucho de olla encartonado;1300
 1831;Klim esencial pno. 25 gr.;1600
 1832;Chachos natural americano 15 gr.;2800
-1833;Det. Fab 700 gr.;8000
+1833;Det. Fab 700 gr.;9800
 1834;Quatro pet 250 ml.;1800
 1835;Algodon JGB 25 gr.;2800
 1836;Nucita crema 14 gr.;800
