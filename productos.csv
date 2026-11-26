@@ -1,7 +1,7 @@
 CODIGO;PRODUCTO;VR.VENTA
-1001;Triguisar 20 gr.;1000
+1001;Triguisar 16 gr.;1000
 1002;Mareol;1200
-1003;Atun Van Camps aceite 80 gr.;7000
+1003;Atun Van Camps aceite 80 gr.;7500
 1004;Aromatica bolsa unidad;200
 1005;Coca Cola 1 L.;5200
 1006;Atun Van Camps agua 80 gr.;7000
@@ -102,7 +102,7 @@ CODIGO;PRODUCTO;VR.VENTA
 1105;DeterK 450 gr.;3600
 1106;Quipitos;800
 1107;Rama caja 170 gr.;5200
-1108;CH. Hys sobre pequeno;1200
+1108;CH. Hys sobre pequeno;1400
 1109;Gaviscon;4200
 1111;H2O 600 ml.;2700
 1112;Casero maracuya relleno;3800
@@ -113,13 +113,13 @@ CODIGO;PRODUCTO;VR.VENTA
 1117;PH Elite Duo;2800
 1118;Chicles Doublemint;2400
 1119;Gomitas Trululu 70 gr.;2300
-1120;Panitos Winny;3500
+1120;Panitos Winny;3700
 1121;Arroz 500 gr.;2500
 1122;Heineken Laton;4500
 1123;Grissly Chocobreak  46 gr.;2500
 1124;Mq. Afeitar Minora;2200
 1125;Dte. Rexona men tapa;1400
-1126;Avena Alpina botella 280 ml.;4600
+1126;Avena Alpina botella 280 ml.;5000
 1127;Manicero con limon 18 gr.;1500
 1128;H Afeitar Minora;600
 1129;Speed Max lata 310 ml.;2200
@@ -175,7 +175,7 @@ CODIGO;PRODUCTO;VR.VENTA
 1181;T Mexana grande 150 gr.;14000
 1182;Alqueria hojuelas 170 gr.;4800
 1183;Fuze Tea 1.2 ml.;5000
-1184;Lavaloza liquido MiDia 500 ml.;3200
+1184;Lavaloza liquido MiDia 500 ml.;3400
 1185;Canela molida Montellano;1000
 1186;Galleta Milo  x 6;1600
 1187;Frutino 2L.;1200
@@ -209,13 +209,13 @@ CODIGO;PRODUCTO;VR.VENTA
 1215;Galleta Milo x 4;1300
 1216;TH Nosotras invisible clasica;4000
 1217;Marlboro Fusion 10;8400
-1218;Yogurt Alpina vaso;2900
+1218;Yogurt Alpina vaso;3300
 1219;Avena Alpina bolsa;2600
 1220;Frunas;700
 1221;Alqueria mym m&m 100 gr.;3800
 1222;Galleta horneada La 96 20 gr.;800
 1223;Alpin caja;3700
-1224;Avena Alpina vaso;4000
+1224;Avena Alpina vaso;4500
 1225;Alpin bolsa;2800
 1226;Vino Sanson;27000
 1227;Alcohol JGB 120 ml.;3700
@@ -314,7 +314,7 @@ CODIGO;PRODUCTO;VR.VENTA
 1322;Cervecero porcionado Zenu;2800
 1323;Salchichon Collarin Zenu;2900
 1324;Salchichon Zenu 225 gr.;5700
-1325;Chocokrispis 30 gr.;1800
+1325;Chocokrispis 30 gr.;1700
 1326;Oreo pequena;1500
 1327;Halls barra;2200
 1328;T Mexana 85 gr.;7500
@@ -348,6 +348,7 @@ CODIGO;PRODUCTO;VR.VENTA
 1356;Ramito x2;2200
 1357;Chicle Xtime;300
 1358;Det. liquido Ultrex 400 ml.;4600
+1359;Mq. Afeitar Xtreme 3 hojas;3200
 1360;Advil Max;2500
 1361;Blancox ropa color;3500
 1363;Sevedol extrafuerte;2300
@@ -382,15 +383,15 @@ CODIGO;PRODUCTO;VR.VENTA
 1395;Vel Rosita;3500
 1396;Gomitas Grissly pna. 40 gr.;1700
 1397;Salero Refisal;1500
-1398;PH Super Blanko max x12 und.;24000
+1398;PH Super Blanko max x12 und.;20200
 1399;Dte. Rexona rollon;4500
 1400;CH. Alma de Romero 18 ml.;1400
 1401;Alka Seltzer;1500
 1402;Bianchi Chocomani;1600
 1403;Sal de frutas Lua;3500
-1404;Bonfiest Plus;4400
+1404;Bonfiest Plus;4600
 1405;Andina Light Laton;3500
-1406;Mq. Afeitar Gillette 3h.;5000
+1406;Mq. Afeitar Gillette 3h.;5600
 1407;Jabon Johnson's;4000
 1408;Crema peinar Sedal;1300
 1409;Confites Bianchi;300
@@ -446,7 +447,9 @@ CODIGO;PRODUCTO;VR.VENTA
 1459;Cepillo Colgate Premier Clean;2700
 1460;Suero costeno Alqueria 200 gr.;5700
 1461;Jengibre molido Montellano;1000
+1462;Mieltertos sobre;2700
 1463;Casero frutos amarillos;2800
+1464;Fritolay platano familiar;8200
 1465;Caseras Botanipapitas 80 gr.;3900
 1466;Galletas Ducales taco 105 gr.;3400
 1467;Candela El Rey;1000
@@ -491,7 +494,7 @@ CODIGO;PRODUCTO;VR.VENTA
 1507;Salsa con mostaza 190 gr.;6400
 1508;Advil gripa;2500
 1509;Crema peinar HyS coco;1200
-1510;Yogo Yogo bolsa;1600
+1510;Yogo Yogo bolsa;1800
 1511;RV Caldas amarillo cuarto;21000
 1512;RV Caldas azul media;27000
 1513;Noxpirin Sinus Tab;1500
@@ -501,7 +504,7 @@ CODIGO;PRODUCTO;VR.VENTA
 1517;Cocosette wafer 46 gr.;2400
 1518;Milo tetra 180 ml.;3500
 1519;Cigarrillo L & M (L y M) (LyM) 10;5200
-1520;Alpinito 45 gr.;1700
+1520;Alpinito 45 gr.;2000
 1521;Trululu chocolores;2000
 1522;Agua oxigenada Osa 120 ml.;3600
 1523;Panuelos Familia;1600
@@ -512,7 +515,7 @@ CODIGO;PRODUCTO;VR.VENTA
 1528;Brisa saborizada  1.5 L;4200
 1529;Candela Gold golpe linterna;1600
 1530;RV Caldas azul garrafa;113000
-1531;Lavaloza liquida MiDia 1000 ml.;7200
+1531;Lavaloza liquida MiDia 1000 ml.;5700
 1532;Cepillo Pro 425 Original;5000
 1533;RV Caldas amarillo media;31000
 1534;RV Caldas shots;5500
@@ -535,7 +538,7 @@ CODIGO;PRODUCTO;VR.VENTA
 1553;Mortadela Zenu;7800
 1554;Aceite Oleosabor 420 ml.;5400
 1555;Margarina La Fina 220 gr.;7500
-1556;X Ray Dol Pack;2000
+1556;X Ray Dol Pack;2200
 1557;Aceite Oleosabor 250 ml.;3300
 1558;Rizadas Yupi de limon;2300
 1559;Panitos Dampy x 120;8200
@@ -567,7 +570,7 @@ CODIGO;PRODUCTO;VR.VENTA
 1586;Buscapina fem;2200
 1587;Club Social BBQ x 6;1200
 1588;Torta zanahoria casera;2800
-1589;Agua Brisa con gas 600 ml.;1800
+1589;Agua Brisa con gas 600 ml.;2000
 1590;MA Hey Razor 3 hojas;2300
 1591;Parmesano Alpina 40 gr.;6600
 1592;Panitos Dampy x 25;2200
@@ -687,7 +690,7 @@ CODIGO;PRODUCTO;VR.VENTA
 1709;Manzana Postobon pet 400 ml.;2600
 1710;Marlboro Gold 10;8000
 1711;Chocolatina Gol 31 gr. pna.;1600
-1712;Alcohol JGB 350 ml.;5800
+1712;Alcohol JGB 350 ml.;6200
 1713;Tampon Nosotras x 3 unidades;2300
 1714;Choclitos familiar;8000
 1715;Trident mediano;1200
@@ -749,7 +752,7 @@ CODIGO;PRODUCTO;VR.VENTA
 1772;Golpe Yupi ranchero 50 gr.;3000
 1773;Limoncitas Ramo;800
 1774;Antioqueno cuarto azul;19000
-1775;Yox de Alpina;3200
+1775;Yox de Alpina;3000
 1776;Cerveza Bacana lata 330 ml.;3200
 1777;Club Colombia lata 330 ml.;3500
 1778;Cereal Tosh artesanal 300 gr.;13400
@@ -770,7 +773,7 @@ CODIGO;PRODUCTO;VR.VENTA
 1794;Coca Cola zero 250 ml.;1500
 1795;Galletas Dux;1100
 1796;Advil Ultra /liquid fill;2800
-1797;Pandeyuca Pandapan;5000
+1797;Pandeyuca 72 gr.;7000
 1798;Hit tetra 200 ml.;1500
 1799;Vela navidena surtida x 10;4600
 1801;Jabon Dove;4300
